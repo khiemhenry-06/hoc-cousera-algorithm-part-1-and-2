@@ -1,11 +1,19 @@
 
 \documentclass[11pt, a4paper]{article}
 \usepackage[a4paper, margin=2cm, headheight=15pt, top=2.5cm, bottom=2.5cm]{geometry}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T5]{fontenc}
+  \usepackage{noto-sans}
+  \renewcommand{\familydefault}{\sfdefault}
+  \usepackage[vietnamese,english]{babel}
+\else
 \usepackage{fontspec}
 \usepackage[vietnamese, english, bidi=basic, provide=*]{babel}
 \babelprovide[import, onchar=ids fonts]{vietnamese}
 \babelprovide[import, onchar=ids fonts]{english}
 \babelfont{rm}{Noto Sans}
+\fi
 
 \usepackage{enumitem}
 \setlist[itemize]{label=--, leftmargin=1.8em, itemsep=2pt, topsep=2pt}
@@ -31,10 +39,9 @@
 \fancyhf{}
 \fancyhead[L]{\small\color{darkgray}\textbf{Báo cáo quá trình học trên Coursera}}
 \fancyhead[R]{\small\color{darkgray}Khóa học: Algorithms (Part I \& II)}
-\fancyfoot[L]{\small\color{darkgray}\textit{Minh chứng hoàn thành MOOC -- Điểm cộng học phần}}
 \fancyfoot[R]{\small\color{darkgray}Trang \thepage}
 \renewcommand{\headrulewidth}{0.5pt}
-\renewcommand{\footrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
 
 % Cấu hình liên kết
 \hypersetup{
@@ -220,14 +227,13 @@
 
 \vspace{0.15cm}
 
-\noindent\textbf{Mô-đun 11: Bảng Ký hiệu Cơ bản (Elementary Symbol Tables)}
+\noindent\textbf{Mô-đun 11: Ứng dụng hình học của cây tìm kiếm nhị phân (Geometric Applications ò BSTs)}
 \begin{itemize}
-    \item \textbf{Thời gian học:} 
-    \item \textbf{Nội dung:} 
-    \item \textbf{Áp dụng kiến thức:} 
-    \item \textbf{Vấn đề gặp phải:} 
-    \item \textbf{Kết quả:} 
-\end{itemize}
+    \item \textbf{Thời gian học:} 06/12/2026
+    \item \textbf{Nội dung:} Học tìm các số nằm trong một khoảng, tìm các đoạn thẳng hoặc hình chữ nhật giao nhau. Với các điểm trên mặt phẳng, cây kd chia theo tọa độ $x$ ở tầng đầu, tầng sau chia theo $y$, rồi cứ thế luân phiên.
+    \item \textbf{Áp dụng kiến thức:} Trong bài Kd-Trees, dùng cây để tìm các điểm nằm trong một khung chữ nhật. Nếu khung tìm kiếm không chạm vào vùng của một nhánh thì bỏ qua cả nhánh đó.
+    \item \textbf{Vấn đề gặp phải:} Khi tìm điểm gần nhấtdễ bỏ sót điểm nằm ngay bên kia đường chia
+    \item \textbf{Kết quả:} Hoàn thành Quiz 100\%. Đã viết hai cách tìm: duyệt từng điểm và dùng cây kd. 
 
 \vspace{0.15cm}
 
@@ -461,4 +467,4 @@ Theo yêu cầu bài tập của giảng viên, dưới đây là các minh ch�
 \end{center}
 
 \vspace{0.5cm}
-
+\end{document}
