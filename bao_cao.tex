@@ -9,7 +9,7 @@
   \usepackage[vietnamese,english]{babel}
 \else
 \usepackage{fontspec}
-\usepackage[vietnamese, english, bidi=basic, provide=*]{babel}
+\usepackage[vietnamese, english, provide=*]{babel}
 \babelprovide[import, onchar=ids fonts]{vietnamese}
 \babelprovide[import, onchar=ids fonts]{english}
 \babelfont{rm}{Noto Sans}
@@ -288,6 +288,7 @@ Khóa học mở rộng sang các bài toán phức tạp trên đồ thị, thu
     \item \textbf{Áp dụng kiến thức:} Áp dụng vào giải bài kiểm tra xem từ 1 đỉnh có đi được đến các đỉnh còn lại không.
     \item \textbf{Vấn đề gặp phải:} gặp khó khăn ở chỗ viết theo kiểu đệ quy.
     \item \textbf{Kết quả:} Hoàn thành Quiz 100\%. đã có thể áp dụng BFS và DFS vào các bài tập liên quan.
+\end{itemize}
 
 \vspace{0.15cm}
 
@@ -313,14 +314,13 @@ Khóa học mở rộng sang các bài toán phức tạp trên đồ thị, thu
 
 \vspace{0.15cm}
 
-\noindent\textbf{Mô-đun 05: }
+\noindent\textbf{Mô-đun 05: Đường đi ngắn nhất (Shortest Paths)}
 \begin{itemize}
-    \item \textbf{Thời gian học:} 
-    \item \textbf{Nội dung:} 
-    \item \textbf{Áp dụng kiến thức:} 
-    \item \textbf{Vấn đề gặp phải:} 
-    \item \textbf{Kết quả:} 
-\end{itemize}
+    \item \textbf{Thời gian học:} 13/12/2026
+    \item \textbf{Nội dung:} Học cách tìm đường có tổng trọng số nhỏ nhất. Dùng Dijkstra khi các trọng số không âm, Bellman--Ford khi có cạnh âm. Với đồ thị có hướng không có chu trình thì duyệt theo thứ tự tô-pô.
+    \item \textbf{Áp dụng kiến thức:} giải bài seam carving tìm một đường điểm ảnh có tổng năng lượng nhỏ nhất rồi xóa đường đó để thu nhỏ ảnh mà ít làm mất chi tiết.
+    \item \textbf{Vấn đề gặp phải:} Khó cài đặt 2 thuật toán.
+    \item \textbf{Kết quả:} Hoàn thành Quiz và bài tập 100\%. vận dụng vào giải các bài tập tìm đường đi ngắn nhất.
 
 \vspace{0.15cm}
 
